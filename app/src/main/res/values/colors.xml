@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Attendance Status Colors -->
+    <color name="present_bg">#c8e6c9</color>
+    <color name="present_text">#388e3c</color>
+    <color name="absent_bg">#ffcdd2</color>
+    <color name="absent_text">#d32f2f</color>
+</resources>
